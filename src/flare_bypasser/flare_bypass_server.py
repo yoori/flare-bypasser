@@ -57,8 +57,7 @@ class RemoveContentTypeRequirementMiddleware(object):
 server = fastapi.FastAPI(
   openapi_url='/docs/openapi.json',
   docs_url='/docs',
-  swagger_ui_parameters={"defaultModelsExpandDepth": -1},
-  tags_metadata=[]
+  swagger_ui_parameters={"defaultModelsExpandDepth": -1}
 )
 
 server.add_middleware(RemoveContentTypeRequirementMiddleware)
